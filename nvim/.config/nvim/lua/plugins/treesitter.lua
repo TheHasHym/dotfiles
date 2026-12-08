@@ -16,6 +16,7 @@ return {
 				"query",
 				"vim",
 				"vimdoc",
+				"json",
 			},
 			auto_install = true,
 			highlight = {
