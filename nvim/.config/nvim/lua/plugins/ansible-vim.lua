@@ -1,8 +1,14 @@
 return {
 	"pearofducks/ansible-vim",
-	config = function()
-		local ansible_name_highlight = "b"
-		local ansible_attribute_highlight = "ba"
-		local ansible_extra_keywords_highlight = 1
+	init = function()
+		vim.g.ansible_name_highlight = "b"
+		vim.g.ansible_attribute_highlight = "ba"
+		vim.g.ansible_extra_keywords_highlight = 1
+		vim.api.nvim_create_autocmd("FileType", {
+			pattern = "ansible",
+			callback = function(args)
+				vim.bo[args.buf].filetype = "yaml.ansible"
+			end,
+		})
 	end,
 }

@@ -1,6 +1,6 @@
 return {
 	{
-		"nvim-telescope/telescope.nvim", -- Fuzzy Finder (files, lsp, etc)
+		"nvim-telescope/telescope.nvim",
 		event = "VimEnter",
 		dependencies = {
 			"nvim-lua/plenary.nvim",
@@ -15,7 +15,6 @@ return {
 			{ "nvim-tree/nvim-web-devicons", enabled = vim.g.have_nerd_font },
 		},
 		config = function()
-			-- [[ Configure Telescope ]]
 			require("telescope").setup({
 				extensions = {
 					["ui-select"] = {
@@ -24,7 +23,6 @@ return {
 				},
 			})
 
-			-- Enable Telescope extensions if they are installed
 			pcall(require("telescope").load_extension, "fzf")
 			pcall(require("telescope").load_extension, "ui-select")
 

@@ -17,6 +17,7 @@ return {
 				"vim",
 				"vimdoc",
 				"json",
+				"yaml",
 			},
 			auto_install = true,
 			highlight = {

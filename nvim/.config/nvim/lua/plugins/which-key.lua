@@ -1,7 +1,7 @@
 return {
 	{
-		"folke/which-key.nvim", -- Useful plugin to show you pending keybinds.
-		event = "VimEnter", -- Sets the loading event to 'VimEnter'
+		"folke/which-key.nvim",
+		event = "VimEnter",
 		opts = {
 			delay = 0,
 			icons = {

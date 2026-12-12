@@ -1,6 +1,6 @@
 return {
 	{
-		"folke/lazydev.nvim", -- `lazydev` configures Lua LSP for Neovim config, runtime and plugins
+		"folke/lazydev.nvim",
 		ft = "lua",
 		opts = {
 			library = {
